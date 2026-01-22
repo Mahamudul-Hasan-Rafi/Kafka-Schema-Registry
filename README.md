@@ -1,4 +1,3 @@
-# Learning
 
 <p align="center">
     <a href="https://www.udemy.com/confluent-schema-registry/?couponCode=GITHUB">
